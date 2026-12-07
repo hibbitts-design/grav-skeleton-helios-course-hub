@@ -9,7 +9,7 @@ navigation:
     toc_position: right
 ---
 
-![16230041026_d438eb2482_k](16230041026_d438eb2482_k.jpg?cropZoom=800,300 "16230041026_d438eb2482_k")
+![iOS family of devices pile (2015)](16230041026_d438eb2482_k.jpg?cropZoom=800,300 "iOS family of devices pile (2015)")
 
 # Week 7 (Jun 20 - 26)
 
@@ -17,7 +17,7 @@ navigation:
 
 ### Summaries and Questions
 
-[Jun 20th Class One-minute Summaries](https://canvas-old.sfu.ca/courses/38847/assignments/292817)
+[Jun 20th Class One-minute Summaries](https://canvas.sfu.ca/courses/3703/assignments)
 
 ### Presented Slides
 
@@ -27,9 +27,9 @@ navigation:
 
 ### Handouts
 
-[One-Page Touch Interaction Design Checklist](https://canvas-old.sfu.ca/courses/55288/files)  
+[One-Page Touch Interaction Design Checklist](https://canvas.sfu.ca/courses/3703/files)  
 [Responsive Web Design Sketch Sheets](http://jeremypalford.com/wp-content/uploads/2013/07/JPA-Responsive-Web-Design-Sketch-Sheets.zip)
 
 ### Required Reading
 
-[embedly]http://blog.invisionapp.com/mobile-first-mobile-only/[/embedly]
+[Mobile first: Insights from going mobile only](https://web.archive.org/web/20170206123208/http://blog.invisionapp.com/mobile-first-mobile-only/) (archived copy)

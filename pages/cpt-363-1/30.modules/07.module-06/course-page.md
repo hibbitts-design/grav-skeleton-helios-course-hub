@@ -9,7 +9,7 @@ navigation:
     toc_position: right
 ---
 
-![2760207306_21ac555261_b](2760207306_21ac555261_b.jpg?cropZoom=800,300 "2760207306_21ac555261_b")
+![The Pay and Go box at the new North Oshawa medical clinic](2760207306_21ac555261_b.jpg?cropZoom=800,300 "The Pay and Go box at the new North Oshawa medical clinic")
 
 # Week 6 (Jun 13 - 19)
 
@@ -17,7 +17,7 @@ navigation:
 
 ### Summaries and Questions
 
-[Jun 13th Class One-minute Summaries](https://canvas-old.sfu.ca/courses/55288/assignments)
+[Jun 13th Class One-minute Summaries](https://canvas.sfu.ca/courses/3703/assignments)
 
 ### Presented Slides
 
@@ -33,8 +33,8 @@ navigation:
 
 ### Assignments
 
-[Usability Inspection](https://canvas-old.sfu.ca/courses/55288/assignments)  
-[Usability Inspection Report Template](https://canvas-old.sfu.ca/courses/55288/files)
+[Usability Inspection](https://canvas.sfu.ca/courses/3703/assignments)  
+[Usability Inspection Report Template](https://canvas.sfu.ca/courses/3703/files)
 
 ### Required Reading
 

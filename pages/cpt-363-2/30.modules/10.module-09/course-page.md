@@ -9,7 +9,7 @@ navigation:
     toc_position: hidden
 ---
 
-![9203760174_499895dece_k](9203760174_499895dece_k.jpg?cropZoom=800,300 "9203760174_499895dece_k")
+![A sample UX questionnaire](9203760174_499895dece_k.jpg?cropZoom=800,300 "A sample UX questionnaire")
 
 # Week 9 (Jul 4 - 10)
 

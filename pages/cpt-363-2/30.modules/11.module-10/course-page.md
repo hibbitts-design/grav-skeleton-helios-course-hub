@@ -1,6 +1,7 @@
 ---
 title: 'Week 10 (Jul 11 - 17)'
 published: true
+visible: false
 icon: tabler/hexagons.svg
 description: How to design products for how people think, learn and feel?
 taxonomy:
@@ -9,7 +10,7 @@ navigation:
     toc_position: right
 ---
 
-![6192507935_3c435c6d94_b](6192507935_3c435c6d94_b.jpg?cropZoom=800,300 "6192507935_3c435c6d94_b")
+![Complex sound mixer](6192507935_3c435c6d94_b.jpg?cropZoom=800,300 "Complex sound mixer")
 
 # Week 10 (Jul 11 - 17)
 
@@ -17,7 +18,7 @@ navigation:
 
 ### Summaries and Questions
 
-[Jul 11th Class One-minute Summaries](https://canvas-old.sfu.ca/courses/55288/assignments)
+[Jul 11th Class One-minute Summaries](https://canvas.sfu.ca/courses/3703/assignments)
 
 ### Presented Slides
 
@@ -27,7 +28,7 @@ navigation:
 
 ### Handouts
 
-[10 Simple Things Writers Can Do To Improve Web Accessibility](http://www.seamlesscms.com/Insights/Content-Accessibility)
+[10 Simple Things Writers Can Do To Improve Web Accessibility](https://web.archive.org/web/20221205222925/https://www.seamlesscms.com/Insights/Content-Accessibility) (archived copy)
 
 ### Required Reading
 

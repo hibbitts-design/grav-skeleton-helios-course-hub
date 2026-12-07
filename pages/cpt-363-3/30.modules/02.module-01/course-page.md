@@ -9,7 +9,7 @@ navigation:
     toc_position: right
 ---
 
-![10610701655_c57e2dc536_o](10610701655_c57e2dc536_o.jpg?cropZoom=800,300 "10610701655_c57e2dc536_o")
+![SFU Academic Quadrangle](10610701655_c57e2dc536_o.jpg?cropZoom=800,300 "SFU Academic Quadrangle")
 
 # Week 1 (May 9 - 15)
 
@@ -17,7 +17,7 @@ navigation:
 
 ### Summaries and Questions
 
-[May 9th Class One-minute Summaries](https://canvas-old.sfu.ca/courses/55288/assignments)
+[May 9th Class One-minute Summaries](https://canvas.sfu.ca/courses/3703/assignments)
 
 ### Presented Slides
 
@@ -33,11 +33,11 @@ navigation:
 
 ### Handouts
 
-[Course Overview](https://canvas-old.sfu.ca/courses/55288/files)
+[Course Overview](https://canvas.sfu.ca/courses/3703/files)
 
 ### Quick Quiz
 [h5p]https://h5p.org/h5p/embed/213956[/h5p]  
 
 ### Recommended Reading
 
-[embedly]https://medium.springboard.com/a-guide-to-the-art-of-guerrilla-ux-testing-69a1411d34fb[/embedly]
+[embedly]https://www.nngroup.com/articles/usability-101-introduction-to-usability/[/embedly]

@@ -9,7 +9,7 @@ navigation:
     toc_position: right
 ---
 
-![4853380320_492f9dce63_b](4853380320_492f9dce63_b.jpg?cropZoom=800,300 "4853380320_492f9dce63_b")
+![Information architecture](4853380320_492f9dce63_b.jpg?cropZoom=800,300 "Information architecture")
 
 # Week 2 (May 16 - 22)
 
@@ -17,7 +17,7 @@ navigation:
 
 ### Summaries and Questions
 
-[May 16th Class One-minute Summaries](https://canvas-old.sfu.ca/courses/55288/assignments)
+[May 16th Class One-minute Summaries](https://canvas.sfu.ca/courses/3703/assignments)
 
 ### Presented Slides
 
@@ -31,11 +31,11 @@ navigation:
 
 ### Handouts
 
-[Product Reaction Cards](https://canvas-old.sfu.ca/courses/55288/files)
+[Product Reaction Cards](https://canvas.sfu.ca/courses/3703/files)
 
 ### Assignments
 
-[Course Reflection Log](https://canvas-old.sfu.ca/courses/55288/assignments)
+[Course Reflection Log](https://canvas.sfu.ca/courses/3703/assignments)
 
 ### Recommended Reading
 

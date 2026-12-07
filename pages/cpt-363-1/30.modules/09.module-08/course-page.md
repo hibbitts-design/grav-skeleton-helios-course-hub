@@ -9,7 +9,7 @@ navigation:
     toc_position: right
 ---
 
-![13966760787_2d0975e6bc_k](13966760787_2d0975e6bc_k.jpg?cropZoom=800,300 "13966760787_2d0975e6bc_k")
+![Interview in coffee shop](13966760787_2d0975e6bc_k.jpg?cropZoom=800,300 "Interview in coffee shop")
 
 # Week 8 (Jun 27 - Jul 3)
 
@@ -17,7 +17,7 @@ navigation:
 
 ### Summaries and Questions
 
-[Jun 27 Class One-minute Summaries](https://canvas-old.sfu.ca/courses/55288/assignments)
+[Jun 27 Class One-minute Summaries](https://canvas.sfu.ca/courses/3703/assignments)
 
 ### Presented Slides
 
@@ -27,14 +27,8 @@ navigation:
 
 ### Assignments
 
-[User Research Report](https://canvas-old.sfu.ca/courses/55288/assignments)  
-[Informed Consent Materials](https://canvas-old.sfu.ca/courses/55288/files)
-
-### Supplemental Materials
-
-[What People Are Really Doing Video](http://vimeo.com/album/169777/video/7099570)
-
-[iframe url="https://player.vimeo.com/video/7099570"/]
+[User Research Report](https://canvas.sfu.ca/courses/3703/assignments)  
+[Informed Consent Materials](https://canvas.sfu.ca/courses/3703/files)
 
 ### Required Reading
 

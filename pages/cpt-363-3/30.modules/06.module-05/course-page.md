@@ -9,7 +9,7 @@ navigation:
     toc_position: right
 ---
 
-![4642289926_7964e733d1_b](4642289926_7964e733d1_b.jpg?cropZoom=800,300 "4642289926_7964e733d1_b")
+![Usability testing](4642289926_7964e733d1_b.jpg?cropZoom=800,300 "Usability testing")
 
 # Week 5 (Jun 6 - 12)
 
@@ -17,7 +17,7 @@ navigation:
 
 ### Summaries and Questions
 
-[Jun 6th Class One-minute Summaries](https://canvas-old.sfu.ca/courses/55288/assignments)
+[Jun 6th Class One-minute Summaries](https://canvas.sfu.ca/courses/3703/assignments)
 
 ### Presented Slides
 
@@ -32,4 +32,4 @@ navigation:
 
 ### Required Reading
 
-[embedly]https://medium.springboard.com/a-guide-to-the-art-of-guerrilla-ux-testing-69a1411d34fb[/embedly]
+[embedly]https://usabilitygeek.com/guerrilla-usability-testing-how-to/[/embedly]

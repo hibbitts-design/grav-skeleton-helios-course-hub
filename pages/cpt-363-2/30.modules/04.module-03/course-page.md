@@ -9,7 +9,7 @@ navigation:
     toc_position: right
 ---
 
-![6384294717_5047a35d48_b](6384294717_5047a35d48_b.jpg?cropZoom=800,300 "6384294717_5047a35d48_b")
+![Bullseye](6384294717_5047a35d48_b.jpg?cropZoom=800,300 "Bullseye")
 
 # Week 3 (May 23 - 29)
 
@@ -17,7 +17,7 @@ navigation:
 
 ### Summaries and Questions
 
-[May 23rd Class One-minute Summaries](https://canvas-old.sfu.ca/courses/55288/assignments)
+[May 23rd Class One-minute Summaries](https://canvas.sfu.ca/courses/3703/assignments)
 
 ### Presented Slides
 
@@ -32,8 +32,8 @@ navigation:
 
 ### Assignments
 
-[Journey Map](https://canvas-old.sfu.ca/courses/55288/assignments)
+[Journey Map](https://canvas.sfu.ca/courses/3703/assignments)
 
 ### Required Reading
 
-[embedly]https://www.aytech.ca/blog/user-journey-map/[/embedly]
+[What is a User Journey Map?](https://web.archive.org/web/20240529135433/https://www.aytech.ca/blog/user-journey-map/) (archived copy)

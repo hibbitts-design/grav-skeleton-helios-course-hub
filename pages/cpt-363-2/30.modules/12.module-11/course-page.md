@@ -1,6 +1,7 @@
 ---
 title: 'Week 11 (Jul 18 - 24)'
 published: true
+visible: false
 icon: tabler/hexagons.svg
 description: What are the essentials of effective visual communication?
 taxonomy:
@@ -9,7 +10,7 @@ navigation:
     toc_position: right
 ---
 
-![4762082009_e0754cd5c3_b](4762082009_e0754cd5c3_b.jpg?cropZoom=800,300 "4762082009_e0754cd5c3_b")
+![Dampening and inking the plate](4762082009_e0754cd5c3_b.jpg?cropZoom=800,300 "Dampening and inking the plate")
 
 # Week 11 (Jul 18 - 24)
 
@@ -17,7 +18,7 @@ navigation:
 
 ### Summaries and Questions
 
-[Jul 18th Class One-minute Summaries](https://canvas-old.sfu.ca/courses/55288/assignments)
+[Jul 18th Class One-minute Summaries](https://canvas.sfu.ca/courses/3703/assignments)
 
 ### Presented Slides
 
@@ -27,9 +28,9 @@ navigation:
 
 ### Assignments
 
-[Usability Tested Mockups](https://canvas-old.sfu.ca/courses/55288/assignments)  
-[Informed Consent Materials](https://canvas-old.sfu.ca/courses/55288/files)
+[Usability Tested Mockups](https://canvas.sfu.ca/courses/3703/assignments)  
+[Informed Consent Materials](https://canvas.sfu.ca/courses/3703/files)
 
 ### Required Reading
 
-[embedly]http://www.uxbooth.com/articles/accessibility-visual-design/[/embedly]
+[Accessibility for Visual Design](https://web.archive.org/web/20250714061954/https://uxbooth.com/articles/accessibility-visual-design/) (archived copy)
