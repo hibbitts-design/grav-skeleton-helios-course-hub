@@ -8,7 +8,7 @@ navigation:
 
 # What’s Happening This Week
 
-## How to explore the problem space?
+## How to explore and communicate possible design solutions?
 
 [doc-grid columns=1]
 
@@ -36,14 +36,12 @@ navigation:
 [doc-grid]
 [doc-card title="Required Reading" icon="tabler/book.svg"]
 
-- [Journey Map](#) assignment [doc-badge label="Sun Jun 12th 11:59pm PDT" color="plain"]
-
-- [Course Reflection Log](#) assignment [doc-badge label="Wed Aug 3rd 11:59pm PDT" color="plain"]
+- [Guerrilla Usability Testing](https://usabilitygeek.com/guerrilla-usability-testing-how-to/)
 
 [/doc-card]
 [doc-card title="Slides to be Discussed" icon="tabler/slideshow.svg"]
 
-- [Guerrilla Usability Testing](https://usabilitygeek.com/guerrilla-usability-testing-how-to/)
+- [Usability Testing](https://www.google.ca/slides/about/)
 
 [/doc-card]
 [/doc-grid]
