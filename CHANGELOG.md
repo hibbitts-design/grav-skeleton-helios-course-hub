@@ -1,5 +1,5 @@
 # v1.3.12
-## XX/XX/2026
+## 12/07/2026
 
 1. [](#improved)
     * Week banners have alt text that describes each photo, instead of its file name
@@ -11,6 +11,7 @@
     * Dead readings in Weeks 3, 7, 10 and 11 and the Welcome page use archived copies, and the dead Guerrilla UX Testing reading is replaced – Usability 101 in Week 1, and Guerrilla Usability Testing in Week 5, the Schedule and the Home page – as in Open Course Space
     * The Home page reminders have the right weekdays (Sun Jun 12th, Wed Aug 3rd), and the Schedule spells behaviours as Week 8 does
     * The Home page names Week 4's topic as its week page does, and Looking Ahead to Next Week lists Week 5's reading and slides instead of repeating this week's reminders
+    * The skeleton package builds with Grav 1.7.53.12, as 1.7.53.10 is no longer available to download
 
 # v1.3.11
 ## 11/18/2026
