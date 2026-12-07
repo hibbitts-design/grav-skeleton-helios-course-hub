@@ -1,3 +1,16 @@
+# v1.3.12
+## XX/XX/2026
+
+1. [](#improved)
+    * Week banners have alt text that describes each photo, instead of its file name
+    * Canvas links go to the same example Canvas course as Open Course Space and the Docsify Open Course Starter Kit
+    * The Welcome pages no longer mention Blackboard Collaborate
+    * Weeks 10 to 13 are hidden for now, as in Open Course Space, and the Schedule lists all 13 weeks with Weeks 1 to 9 linked
+1. [](#bugfix)
+    * Week 8 no longer has the What People Are Really Doing video, as it's no longer available
+    * Dead readings in Weeks 3, 7, 10 and 11 and the Welcome page use archived copies, and the dead Guerrilla UX Testing reading is replaced – Usability 101 in Week 1, and Guerrilla Usability Testing in Week 5, the Schedule and the Home page – as in Open Course Space
+    * The Home page reminders have the right weekdays (Sun Jun 12th, Wed Aug 3rd), and the Schedule spells behaviours as Week 8 does
+
 # v1.3.11
 ## 11/18/2026
 
