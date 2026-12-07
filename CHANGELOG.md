@@ -10,6 +10,7 @@
     * Week 8 no longer has the What People Are Really Doing video, as it's no longer available
     * Dead readings in Weeks 3, 7, 10 and 11 and the Welcome page use archived copies, and the dead Guerrilla UX Testing reading is replaced – Usability 101 in Week 1, and Guerrilla Usability Testing in Week 5, the Schedule and the Home page – as in Open Course Space
     * The Home page reminders have the right weekdays (Sun Jun 12th, Wed Aug 3rd), and the Schedule spells behaviours as Week 8 does
+    * The Home page names Week 4's topic as its week page does, and Looking Ahead to Next Week lists Week 5's reading and slides instead of repeating this week's reminders
 
 # v1.3.11
 ## 11/18/2026
